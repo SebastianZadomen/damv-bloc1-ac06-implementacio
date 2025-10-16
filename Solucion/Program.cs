@@ -3,34 +3,26 @@ using System;
 using System.ComponentModel;
 using System.Security.Cryptography;
 namespace Soluciones;
-public class EuroToDollar
+public class AverageThreeNumbers
 {
-    /*ALGORITHM EuroToDollar
-    CONSTANTS
-        EXCHANGE_RATE <- 1.12
-        MSG_INPUT <- "Enter amount in euros:"
-        MSG_RESULT <- "Amount in dollars:"
-    VARIABLES
-        euros, dollars: REAL
-    BEGIN
-        WRITE MSG_INPUT
-        READ euros
-        dollars <- euros * EXCHANGE_RATE
-        WRITE MSG_RESULT, dollars
-END
-*/
     public static void Main()
     {
-        const float ExchangeRate = 1.12F;
-        const string MsgInput = "Enter amount in euros:";
-        const string MsgResult = "Amount in dollars: ";
-        float euros, dollars;
-        Console.WriteLine(MsgInput);
-        euros = Convert.ToSingle(Console.ReadLine());
+        
+        const string MsgInput1 = "Enter the first number:";
+        const string MsgInput2 = "Enter the second number:";
+        const string MsgInput3 = "Enter the third number:";
+        const string MsgResult = "The average is: ";
+        float num1, num2, num3, average;
+        Console.WriteLine(MsgInput1);
+        num1 = Convert.ToSingle(Console.ReadLine());
+        Console.WriteLine(MsgInput2);
+        num2 = Convert.ToSingle(Console.ReadLine());
+        Console.WriteLine(MsgInput3);
+        num3 = Convert.ToSingle(Console.ReadLine());
 
-        dollars = euros * ExchangeRate;
+        average = (num1 + num2 + num3) / 3;
 
-        Console.WriteLine(MsgResult+ dollars);
+        Console.WriteLine(MsgResult+ average);
 
     }
 }
