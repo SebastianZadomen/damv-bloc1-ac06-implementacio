@@ -3,21 +3,34 @@ using System;
 using System.ComponentModel;
 using System.Security.Cryptography;
 namespace Soluciones;
-public class RectangleArea
+public class EuroToDollar
 {
+    /*ALGORITHM EuroToDollar
+    CONSTANTS
+        EXCHANGE_RATE <- 1.12
+        MSG_INPUT <- "Enter amount in euros:"
+        MSG_RESULT <- "Amount in dollars:"
+    VARIABLES
+        euros, dollars: REAL
+    BEGIN
+        WRITE MSG_INPUT
+        READ euros
+        dollars <- euros * EXCHANGE_RATE
+        WRITE MSG_RESULT, dollars
+END
+*/
     public static void Main()
     {
-        const string MsgInput_Width = "Enter the width of the rectangle:";
-        const string MsgInput_Height = "Enter the height of the rectangle:";
-        const string MsgResult = "The area of the rectangle is: ";
-        double width, height, area;
-        Console.WriteLine(MsgInput_Width);
-        width = Convert.ToDouble(Console.ReadLine());
-        Console.WriteLine(MsgInput_Height);
-        height = Convert.ToDouble(Console.ReadLine());
-        area = width * height;
+        const float ExchangeRate = 1.12F;
+        const string MsgInput = "Enter amount in euros:";
+        const string MsgResult = "Amount in dollars: ";
+        float euros, dollars;
+        Console.WriteLine(MsgInput);
+        euros = Convert.ToSingle(Console.ReadLine());
 
-        Console.WriteLine(MsgResult+area);
+        dollars = euros * ExchangeRate;
+
+        Console.WriteLine(MsgResult+ dollars);
 
     }
 }
